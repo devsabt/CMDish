@@ -40,7 +40,7 @@ The development environment generally requires:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/devsabt/CMDish.git
 cd CMDish
 ```
 

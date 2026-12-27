@@ -1,7 +1,7 @@
 <div align=center>
   
 # CMDish
-### Command-line Knowledge & Productivity Application
+**Command-line Knowledge & Productivity Application**
 
 </div>
 

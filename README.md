@@ -61,17 +61,6 @@ It is not a terminal emulator, shell interpreter, package manager, shell replace
 
 Its primary purpose is to provide a dedicated environment for command-line knowledge and productivity.
 
-## Getting Started
-
-### Prerequisites
-
-- Rust toolchain
-- Cargo
-- GTK4 development libraries
-- Git
-
-### Clone the Repository
-
 ```bash
 git clone <repository-url>
 cd CMDish

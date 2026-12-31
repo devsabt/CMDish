@@ -1,6 +1,6 @@
 # CMDish
 
-### Command-line Knowledge & Productivity Application
+### Command-line Knowledge & Productivity Application.
 
 CMDish is an open-source, cross-platform desktop application designed to help users discover, understand, construct, and organize command-line commands across different operating systems and shells.
 
